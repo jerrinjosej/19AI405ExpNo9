@@ -1,0 +1,32 @@
+Room (1, 1): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (2, 1)]
+Room (1, 2): Breeze=True, Stench=False
+Inferred safe: [(1, 1), (1, 2), (2, 1)]
+Room (1, 1): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (2, 1)]
+Room (2, 1): Breeze=False, Stench=True
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Room (2, 2): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Room (2, 3): Breeze=True, Stench=False
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Room (2, 4): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Room (3, 4): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Room (4, 4): Breeze=False, Stench=False
+Inferred safe: [(1, 1), (1, 2), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]
+Pit inferred at: (1, 3)
+Wumpus inferred at: (3, 1)
+Exit reached safely at (4, 4).
+Route: [(1, 1), (1, 2), (1, 1), (2, 1), (2, 2), (2, 3), (2, 4), (3, 4), (4, 4)]
